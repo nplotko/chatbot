@@ -1,0 +1,83 @@
+.app {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.messages {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  min-height: 320px;
+}
+
+.empty,
+.loading {
+  margin: 0;
+  color: #666;
+}
+
+.error {
+  margin: 0;
+  color: #b00020;
+}
+
+.message {
+  padding: 0.75rem;
+  border-radius: 8px;
+}
+
+.message.user {
+  background: #eef4ff;
+}
+
+.message.assistant {
+  background: #f0f0f0;
+}
+
+.message p {
+  margin: 0.25rem 0 0;
+}
+
+.composer {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.composer input {
+  flex: 1;
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.composer button {
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background: #111;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.composer button:disabled,
+.composer input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
