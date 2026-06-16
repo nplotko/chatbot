@@ -1,5 +1,6 @@
 import { FormEvent, useState } from 'react';
 import Markdown from 'react-markdown';
+import remarkGfm from 'remark-gfm';
 import './App.css';
 
 type Message = {
@@ -24,7 +25,18 @@ function MessageBody({
 
   return (
     <div className="markdown">
-      <Markdown>{message.content}</Markdown>
+      <Markdown
+        remarkPlugins={[remarkGfm]}
+        components={{
+          table: ({ children }) => (
+            <div className="table-wrapper">
+              <table>{children}</table>
+            </div>
+          ),
+        }}
+      >
+        {message.content}
+      </Markdown>
     </div>
   );
 }

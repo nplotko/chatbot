@@ -72,8 +72,7 @@ h1 {
 
 .markdown p,
 .markdown ul,
-.markdown ol,
-.markdown table {
+.markdown ol {
   margin: 0.5rem 0;
 }
 
@@ -94,6 +93,11 @@ h1 {
   padding-left: 1.25rem;
 }
 
+.table-wrapper {
+  overflow-x: auto;
+  margin: 0.5rem 0;
+}
+
 .markdown table {
   width: 100%;
   border-collapse: collapse;
@@ -105,10 +109,16 @@ h1 {
   border: 1px solid #ccc;
   padding: 0.35rem 0.5rem;
   text-align: left;
+  vertical-align: top;
 }
 
 .markdown th {
   background: #e8e8e8;
+  font-weight: 600;
+}
+
+.markdown tr:nth-child(even) td {
+  background: #fafafa;
 }
 
 .markdown strong {
